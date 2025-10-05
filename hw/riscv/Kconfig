@@ -9,6 +9,16 @@ config IBEX
 
 # RISC-V machines in alphabetical order
 
+config ALLWINNER_D1
+    bool
+    default y
+    depends on RISCV64
+    select DEVICE_TREE
+    select RISCV_ACLINT
+    select SIFIVE_PLIC
+    select SERIAL_MM
+    select UNIMP
+
 config MICROCHIP_PFSOC
     bool
     default y
